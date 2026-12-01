@@ -254,3 +254,22 @@ carpeta; además, **taller12** (carpeta JARDIN) ahora también aparece en Jardí
 espontáneo y sus materias").
 
 Menú del celular (26-11-2026): "La Escuelita" y "Proyecto Pedagógico" se despliegan con una flecha; las subopciones van una abajo de la otra. Microcopy nuevo (solo lectores de pantalla): "Ver opciones de La Escuelita" / "Ver opciones de Proyecto Pedagógico".
+
+## 16. Devolución de la escuela (30-11-2026, "Devolución de La Escuelita - cambios texto y fotos")
+
+Hecho, tal cual el documento:
+- **Logos:** navbar y loader con los logos **por separado: Jardín y al lado Primaria** (los mismos archivos del pie). Se dejó de usar el circular.
+- **Portada del Inicio:** debajo de La Escuelita, en cursiva, "Primera escuela de educación a través del arte".
+- **Cronología:** cinco hitos nuevos (2020, 2021, 2023 y dos de 2024).
+- **Nuestro equipo:** Nora Silvia Cassinelli pasa al final del Jardín como Asesora institucional; en Primaria se suman las tres asesoras. Nuevo texto del Modelo de Intervención Psicológica (sin "reactivo") y de Participación estratégica. Dos fotos nuevas (equipo del Jardín y de la Primaria) en lugar de la anterior.
+- **Nuestra historia → V.E.A.:** integrantes de la Comisión.
+- **Jardín:** "Nuestros lenguajes (talleres específicos)" → "Plástica, música y juego dramático" (también en la barra de secciones); "Talleres Específicos y Rutina" → "El taller cotidiano y los talleres de música y juego dramático" con el texto nuevo; sin "específicos/específico" en El gesto espontáneo y en Adaptación (Taller de 4); nuevo texto del Taller de Música; cambios en Proceso de Adaptación, Lenguaje de Signos y Exploración de Materiales (Taller de 2). Fotos nuevas en Taller de 2 y Taller de 4.
+- **Calesita del Inicio:** se sacó la foto del tobogán.
+- **Comunidad:** se sumó la foto de graduados en la puerta de entrada.
+- **Fotos con el piso manchado** (portada del Inicio/Primaria "Bienvenidos a tercero", compu y celular, y la muestra "Estepa y bosque patagónico"): se limpiaron las manchas del piso con retoque (relleno con la textura del propio piso; no se usó IA ni se tocaron chicos ni objetos). Los archivos anteriores quedan en `_material/devolucion-30-11/antes-de-limpiar-piso/`. En Primaria, la foto del aula ahora usa la versión mejorada (la misma de la portada).
+
+Para confirmar con la escuela:
+- **Correcciones mínimas de tipeo** que se hicieron: "ontinuar" → "continuar", "q" → "que", "podia" → "podía", "Personalidad destacados" → "destacada", "Naturates" → "Naturales", "Rafalea" → **"Rafaela"** Bitran (¿es así el nombre?); se agregaron los puntos finales que faltaban.
+- **Se dejó tal cual**, por si quieren corregirlo: "…familias y docentes. con un enfoque preventivo…" (¿coma en vez de punto?), "Conocerla y **despegarla**" (¿"desplegarla"?), "sus bellas rondas **tomados** de la mano", "Concejo deliberante", "La Comisión de V.E.A está integrada por" (sin punto final en V.E.A), "Bitran" (Comisión) y "Bitrán" (asesora), "Maria" sin tilde en Maria Cristina y Maria Alejandra.
+- El título "Plástica, música y juego dramático" encabeza la sección que también incluye Educación Física y El Espacio de la Literatura. ¿Está bien así?
+- Microcopy nuevo (para aprobar): títulos de los hitos nuevos de la cronología, tomados del propio texto: "La Escuelita adapta su metodología al espacio virtual", "Muestra abierta a la comunidad", "La noche de los museos", "La escuelita festeja sus 65 años", "Personalidad destacada de la Educación". Pies de las fotos del equipo: "Nivel Inicial (Jardín)" / "Nivel Primario" (los nombres de nivel que ya usa la página).

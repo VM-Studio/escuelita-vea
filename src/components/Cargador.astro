@@ -1,16 +1,16 @@
 ---
-// Loader: el logo circular de La Escuelita aparece centrado y la pantalla se levanta como una hoja de papel.
+// Loader: los logos del Jardín y de la Primaria, uno al lado del otro, aparecen centrados y la pantalla se levanta como una hoja de papel.
 // · Solo en la primera visita de la sesión (sessionStorage) — lo decide el script del <head>.
 // · Sin JS no existe (display:none salvo html.con-cargador).
 // · Si el JS de animación falla o tarda: la animación CSS de respaldo lo retira sola.
-// · Un solo logo, centrado (rev. 25-11-2026).
-import LogoCircular from './LogoCircular.astro';
+// · Logos por separado: Jardín y al lado Primaria (rev. 30-11-2026; antes, el circular).
+import LogosNiveles from './LogosNiveles.astro';
 ---
 <div class="cargador" data-cargador aria-hidden="true">
   <div class="cargador__hoja" data-cargador-hoja>
     <div class="cargador__logos">
       <div class="cargador__logo" data-cargador-logo="centro">
-        <LogoCircular alto={240} decorativo prioridad />
+        <LogosNiveles alto={170} decorativo prioridad />
       </div>
     </div>
   </div>
@@ -41,7 +41,8 @@ import LogoCircular from './LogoCircular.astro';
   .cargador__logo { opacity: 0; }
   /* En celulares, un poco más chico */
   @media (max-width: 600px) {
-    .cargador__logo :global(img) { height: 180px !important; width: 180px !important; }
+    .cargador__logo :global(.logos-niveles__jardin) { height: 112px !important; }
+    .cargador__logo :global(.logos-niveles__primaria img) { height: 96px !important; }
   }
   /* Respaldo CSS de la entrada (por si el JS tarda): */
   .cargador__logo { animation: cargador-entra 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.05s forwards; }

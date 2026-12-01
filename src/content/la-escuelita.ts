@@ -68,6 +68,17 @@ export const laEscuelita = {
       'En 1992, Marta Calvo convocó a un grupo de colaboradores para crear la asociación civil sin fines de lucro V.E.A. Su propósito fundamental fue propiciar y expandir el modelo cultural educativo de La Escuelita hacia la comunidad.',
       'La Comisión de V.E.A. se conforma por profesionales con una extensa trayectoria y un profundo sentido de pertenencia en la institución. Tras ser presidida por su fundadora hasta 2023, la presidencia actual fue asumida por quien se desempeñaba como vicepresidente hasta dicha fecha. Este paso asegura la continuidad del modelo que sostenemos desde hace casi 70 años.',
     ],
+    comision: {
+      titulo: 'La Comisión de V.E.A está integrada por:',
+      integrantes: [
+        { cargo: 'Presidenta', nombre: 'Nora Silvia Cassinelli' },
+        { cargo: 'Vicepresidente', nombre: 'Pedro Chemes' },
+        { cargo: 'Secretaria', nombre: 'Maria Cristina Castagnino' },
+        { cargo: 'Tesorera', nombre: 'Susana Gonzalez' },
+        { cargo: 'Vocales', nombre: 'María Laura Pérez, Maria Alejandra Chemes, Mariana Gaitan, Pedro Guillone, Soledad Perotti' },
+        { cargo: 'Revisores de Cuentas', nombre: 'Rafaela Bitran y Alicia Cuestas' },
+      ],
+    },
     ejesTitulo: 'Proyectos educativos y ejes de acción de V.E.A.',
     ejes: [
       { etiqueta: 'Consolidación pedagógica', texto: 'Fortalecimiento continuo de la Educación por el Arte en el Nivel Inicial.' },

@@ -8,14 +8,20 @@ import { parrafos, acento } from '../../lib/texto';
 ---
 <Base
   titulo="Nuestro equipo"
-  descripcion="El equipo de La Escuelita: fundadora, asesora institucional y los equipos de conducción de Jardín y Primaria. Compromiso docente y perfiles pedagógicos."
+  descripcion="El equipo de La Escuelita: fundadora y los equipos de conducción de Jardín y Primaria. Compromiso docente y perfiles pedagógicos."
 >
   <section class="cabeza" data-hero>
     <div class="contenedor">
       <p class="t-volanta" data-hero-resto>La Escuelita</p>
       <h1 class="cabeza__titulo" data-hero-titular>{e.titulo}</h1>
-      <div class="cabeza__foto" data-hero-resto>
-        <Foto id="equipo-docente-hoy" ratio="21/9" sizes="(min-width: 76em) 72rem, 94vw" prioridad celular />
+      {/* Rev. 30-11-2026: dos fotos, el equipo del Jardín y el de la Primaria */}
+      <div class="cabeza__fotos" data-hero-resto>
+        {e.niveles.map((n) => (
+          <figure class="cabeza__foto">
+            <Foto id={n.foto} ratio="4/3" foco={n.foco} sizes="(min-width: 76em) 35rem, (min-width: 48em) 46vw, 94vw" prioridad />
+            <figcaption class="cabeza__pie">{n.nivel}</figcaption>
+          </figure>
+        ))}
       </div>
     </div>
   </section>
@@ -27,10 +33,6 @@ import { parrafos, acento } from '../../lib/texto';
         <div class="persona persona--fundadora" data-revelar>
           <p class="persona__cargo">{e.fundadora.cargo}</p>
           <p class="persona__nombre">{e.fundadora.nombre}</p>
-        </div>
-        <div class="persona persona--asesora" data-revelar>
-          <p class="persona__cargo">{e.asesora.cargo}</p>
-          <p class="persona__nombre">{e.asesora.nombre}</p>
         </div>
       </div>
       <svg class="organigrama__ramas" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true" data-dibujar>
@@ -108,12 +110,10 @@ import { parrafos, acento } from '../../lib/texto';
   .cabeza { padding-top: calc(var(--header-h) + 2.72rem); }
   .cabeza__titulo { margin-top: 1rem; font-size: 2.58rem; font-size: clamp(2.58rem, 1.312rem + 3.6vw, 4.5rem); font-weight: 300; letter-spacing: -0.04em; }
   .cabeza__paleta { margin-top: 1rem; }
-  .cabeza__foto { margin-top: 2rem; }
-  /* En el celular: la versión vertical de la foto del equipo, en un recuadro más alto para que se vean las caras */
-  @media (max-aspect-ratio: 3/4) {
-    .cabeza__foto :global(.foto--recorte) { --pt: 105% !important; }
-    .cabeza__foto :global(.foto img) { object-position: 50% 72% !important; }
-  }
+  .cabeza__fotos { display: grid; grid-template-columns: 1fr; grid-gap: 1.275rem; gap: 1.275rem; margin-top: 2rem; }
+  .cabeza__foto { margin: 0; }
+  .cabeza__pie { margin-top: 0.6rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--tinta-suave); }
+  @media (min-width: 48em) { .cabeza__fotos { grid-template-columns: 1fr 1fr; grid-gap: 1.7rem; gap: 1.7rem; } }
   .cabeza__foto :global(.foto) { border-radius: 3px; box-shadow: 0 30px 60px -40px rgba(35, 32, 28, 0.6); }
   .cabeza__trazo { width: 60%; max-width: 24rem; height: 1.3rem; margin-top: 0.75rem; }
   .cabeza__trazo :global(svg) { width: 100%; height: 100%; }
@@ -126,8 +126,6 @@ import { parrafos, acento } from '../../lib/texto';
   .persona__aro { position: relative; display: inline-block; padding: 0.55em 0.9em 0.6em; }
   .persona__circulo { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
   .persona--fundadora .persona__cargo { margin-bottom: 0.4rem; }
-  .persona--asesora { margin-top: 1.488rem; }
-  .persona--asesora .persona__nombre { font-size: 1.26rem; font-size: var(--t-lg); }
   .organigrama__ramas { display: block; width: 100%; max-width: 40rem; height: 3.6rem; margin: 1.25rem auto 0; overflow: visible; }
   .organigrama__niveles { display: grid; grid-template-columns: 1fr; grid-gap: 1.275rem; gap: 1.275rem; }
   .nivel-eq { padding: 1.7rem 1.275rem; padding: clamp(1.275rem, 2.1vw, 1.7rem); border-radius: var(--radio-lg); }

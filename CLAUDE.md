@@ -34,9 +34,9 @@ cálido, artesanal, humano. Nada corporativo, nada de plantilla de colegio, nada
 - Video del Rap del Litio: componente listo, apagado (`PUBLICAR.videoRapDelLitio`).
 
 ## Logos
-- Rev. 25-11-2026: navbar y loader usan un solo logo, el circular de La Escuelita (Jardín + Primaria):
-  `src/components/LogoCircular.astro` → `public/logos/logo-circular(-sm).{webp,png}` (original en
-  `_material/logos/originales/`). En el navbar lleva al Inicio; en el loader va centrado. Se sacó V.E.A. del navbar.
+- Rev. 30-11-2026: navbar y loader usan los logos **por separado: Jardín y al lado Primaria**
+  (`src/components/LogosNiveles.astro`: `la-escuelita-sinfondo` + `primaria-pie`, los mismos del pie). En el navbar
+  llevan al Inicio; en el loader van centrados. El circular (`LogoCircular.astro`) quedó sin uso. Sin V.E.A. en el navbar.
 - No redibujar, recolorear ni deformar logos. Hoy son provisorios (`public/logos/`, `src/components/Logo.astro`).
 
 ## Técnica

@@ -32,7 +32,7 @@ export const jardin = {
       titulo: 'El gesto espontáneo y sus materias',
       texto: [
         'El dibujo, el movimiento, la voz, las manos y el cuerpo todo son el escenario donde se despliega el gesto espontáneo de las infancias. Es su lengua, que se vuelve lenguaje propio en un ambiente propicio que alberga, contiene y ayuda a crecer desde la riqueza interna.',
-        'Materiales como crayones, masa, témpera, arcilla, tinta china, anilinas y la técnica de collage forman parte del taller cotidiano. Estos elementos se articulan de manera constante con los talleres específicos de Música, Juego Dramático, Educación Física y los espacios literarios.',
+        'Materiales como crayones, masa, témpera, arcilla, tinta china, anilinas y la técnica de collage forman parte del taller cotidiano. Estos elementos se articulan de manera constante con los talleres de Música, Juego Dramático, Educación Física y los espacios literarios.',
       ],
     },
   },
@@ -45,12 +45,12 @@ export const jardin = {
         nombre: 'Taller de 2',
         subtitulo: 'El inicio de la socialización',
         intro: 'Cuando las niñas y niños llegan al taller de dos años, se encuentran en una edad propicia para comenzar el proceso de socialización que representa el jardín.',
-        foto: 'sala2-tunel-arena',
+        foto: 'taller2-masa-mesa-roja', // rev. 30-11-2026: foto enviada por la escuela
         apartados: [
-          { etiqueta: 'Proceso de Adaptación', texto: 'Este pasaje del núcleo familiar primario a la escuela cuenta con el acompañamiento de las familias o adultos referentes. Es un camino que respeta el tiempo necesario para que cada niño y familia establezcan un sólido vínculo de confianza y afecto.' },
-          { etiqueta: 'Exploración de Materiales', texto: 'Los diferentes materiales con sus múltiples posibilidades son la consigna. Se acompaña la exploración y la expresión mediante técnicas que se repiten y complejizan a lo largo de todo el jardín.' },
-          { etiqueta: 'El Lenguaje de Signos', texto: 'El dibujo muestra con claridad un lenguaje de signos. En sus garabatos, primero desordenados fruto de la descarga, comienzan a emerger puntos y líneas hasta cerrar formas. Lo que surge del movimiento como un gesto espontáneo se organiza en la hoja y cobra sentido para un otro que lo recibe con amor.' },
-          { etiqueta: 'Talleres Específicos y Rutina', texto: 'Una vez construido un vínculo de afecto y seguridad con sus maestras cotidianas, se suma una vez por semana el Taller de Música y una vez por semana el Taller de Juego Dramático. Los mismos docentes acompañan su crecimiento a lo largo de los años. La construcción de una rutina contenedora les otorga la seguridad para apropiarse del espacio desde el disfrute.' },
+          { etiqueta: 'Proceso de Adaptación', texto: 'Este pasaje del núcleo familiar primario a la escuela cuenta con el acompañamiento a las familias o adultos referentes. Es un camino que respeta el tiempo necesario para que cada niño y familia establezcan un sólido vínculo de confianza y afecto.' },
+          { etiqueta: 'Exploración de Materiales', texto: 'Los diferentes materiales con sus múltiples posibilidades son, en un principio, la consigna misma. Se acompaña la exploración y la expresión mediante técnicas que se repiten y complejizan a lo largo de todo el jardín.' },
+          { etiqueta: 'El Lenguaje de Signos', texto: 'El dibujo muestra con claridad un lenguaje de signos. En sus garabatos, primero desordenados fruto de la descarga, comienzan a emerger puntos y líneas hasta cerrar formas. Lo que surge del movimiento como un gesto espontáneo se organiza en la hoja y cobra sentido para el niño y para aquel que lo registra, recibe y valora con amor.' },
+          { etiqueta: 'El taller cotidiano y los talleres de música y juego dramático', texto: 'Una vez construido un vínculo de afecto y seguridad con sus maestras cotidianas, se suma una vez por semana el Taller de Música y una vez por semana el Taller de Juego Dramático. Los mismos docentes acompañan su crecimiento a lo largo de los años. La construcción de una rutina contenedora les otorga la seguridad para apropiarse del espacio desde el disfrute y la seguridad que da el ritmo de una rutina, que siempre se vuelve a encontrar. Sobre todo en los más pequeños con su construcción aún precaria del tiempo.' },
         ],
       },
       {
@@ -71,7 +71,7 @@ export const jardin = {
         nombre: 'Taller de 4',
         subtitulo: 'Conciencia grupal y autonomía',
         intro: 'En esta etapa del crecimiento, los niños y niñas afianzan una mayor coordinación corporal que se refleja en todas sus expresiones. De esta manera, adquieren movimientos con una intencionalidad más dirigida.',
-        foto: 'sala4-dibujo-propio',
+        foto: 'taller4-ronda-dibujo', // rev. 30-11-2026: foto enviada por la escuela
         apartados: [
           { etiqueta: 'Proyectos Compartidos', texto: 'La conciencia grupal de los chicos emerge con fuerza, lo que permite el inicio del trabajo en proyectos compartidos. Se propone la dinámica del trabajo grupal, que implica la construcción de acuerdos, la espera, la capacidad de frustración y la de reparación.' },
           { etiqueta: 'Conversaciones y Escucha Atenta', texto: 'Surgen las grandes inquietudes sobre los otros, la vida, la muerte y el entorno. El maestro coordina las conversaciones dando tiempo y espacio a cada uno. Todas las voces son importantes y merecen ser escuchadas para construir una escucha atenta y valorar el aporte del otro.' },
@@ -97,7 +97,7 @@ export const jardin = {
     ],
   },
   lenguajes: {
-    titulo: 'Nuestros lenguajes (talleres específicos)',
+    titulo: 'Plástica, música y juego dramático',
     items: [
       {
         id: 'taller-de-plastica',
@@ -118,7 +118,11 @@ export const jardin = {
         titulo: 'Taller de Música',
         foto: 'musica-instrumentos',
         frase: 'Una voz que sea la voz de todos y todas.',
-        intro: 'La música constituye el vehículo natural de la expresión infantil, un vínculo sonoro que se forma desde la vida intrauterina a través del lenguaje cantado y la fuerte significación afectiva del canto materno. El propósito del taller es enriquecer ese lazo, y utilizarlo como un promotor lúdico de esquemas de comunicación indispensables para la integración grupal y social.',
+        intro: [
+          'La música constituye el vehículo natural de la expresión infantil, un vínculo sonoro que se forma desde la vida intrauterina a través del lenguaje cantado y la fuerte significación afectiva del canto materno.',
+          'Lo primero es el canto, el uso de la voz que es nuestro primer instrumento. Conocerla y despegarla. Con el tiempo el objetivo será lograr el canto grupal. Las canciones nuevas siempre alternando con nuestro cancionero popular tradicional y sus bellas rondas tomados de la mano.',
+          'El propósito del taller es enriquecer ese lazo, y utilizarlo como un promotor lúdico de esquemas de comunicación indispensables para la integración grupal y social.',
+        ],
         apartados: [
           { etiqueta: 'Jugar Cantando', texto: 'Cantar mientras se juega involucra profundamente al niño, quien compromete su cuerpo y su sensibilidad. A través de la experiencia se trabajan nociones temporales, alturas, texturas e intensidades.' },
           { etiqueta: 'La Voz del Grupo', texto: 'Uno de los principales objetivos es lograr el canto grupal a medida que los chicos crecen y se consolidan: una voz que sea la voz de todos y todas.' },
@@ -197,7 +201,7 @@ export const jardin = {
       { etiqueta: 'Acompañamiento Afectivo', texto: 'Durante este período, un miembro de la familia o referente afectivo acompaña en el taller. Acordamos la despedida recién cuando se consolida el vínculo entre el niño y sus maestras, y se construye un lazo de confianza firme entre los adultos. Entendemos la adaptación como la oportunidad de que las familias nos conozcan en el hacer cotidiano.' },
       { etiqueta: 'Taller de 2', texto: 'Comienza con al menos dos encuentros individuales con la maestra. Luego se suman las instancias que el niño necesite para interactuar con ella. Más adelante, los encuentros se realizan en dúos o tríos, hasta la incorporación gradual de todo el grupo, respetando los ritmos singulares.' },
       { etiqueta: 'Taller de 3', texto: 'Tras los encuentros individuales para conocer a las maestras y el espacio, los chicos de nuevo ingreso concurren juntos durante unos días. De esta manera construyen un vínculo mutuo para fortalecerse antes de sumarse a los compañeros que vienen desde el taller de 2.' },
-      { etiqueta: 'Taller de 4', texto: 'Además de los encuentros individuales para conocer a su maestra y la escuela, los niños realizan un breve taller específico. Este espacio les permite familiarizarse de forma práctica con los materiales y las dinámicas cotidianas de La Escuelita.' },
+      { etiqueta: 'Taller de 4', texto: 'Además de los encuentros individuales para conocer a su maestra y la escuela, los niños realizan un breve taller. Este espacio les permite familiarizarse de forma práctica con los materiales y las dinámicas cotidianas de La Escuelita.' },
     ],
   },
   horarios: {

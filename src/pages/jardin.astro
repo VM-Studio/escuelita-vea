@@ -20,7 +20,7 @@ const subnav = [
   { href: '#la-vida-en-el-jardin', texto: 'La vida en el Jardín' },
   { href: '#propuesta', texto: 'Propuesta pedagógica' },
   { href: '#talleres', texto: 'Nuestros talleres' },
-  { href: '#lenguajes', texto: 'Nuestros lenguajes' },
+  { href: '#lenguajes', texto: 'Plástica, música y juego dramático' },
   { href: '#patio', texto: 'El patio' },
   { href: '#adaptacion', texto: 'Adaptación' },
   { href: '#horarios', texto: 'Horarios' },
@@ -159,7 +159,9 @@ const subnav = [
           <div class="zigzag__texto">
             <span class="zigzag__n" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
             <h3 class="zigzag__titulo" id={`${l.id}-t`}>{l.titulo}</h3>
-            <p class="zigzag__intro">{l.intro}</p>
+            {Array.isArray(l.intro)
+              ? <div class="zigzag__intro zigzag__intro--parrafos" set:html={parrafos(l.intro)} />
+              : <p class="zigzag__intro">{l.intro}</p>}
             <div class="zigzag__topicos">
               {l.apartados.map((a, k) => (
                 <Acordeon id={`${l.id}-${k + 1}`} titulo={a.etiqueta} grupo={l.id} nivelTitulo="h4" class="topico">
@@ -320,6 +322,7 @@ const subnav = [
   .zigzag__n { display: block; font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 0.8125rem; letter-spacing: 0.1em; color: var(--bordo); }
   .zigzag__titulo { margin-top: 0.5rem; font-size: 1.8rem; font-size: clamp(1.8rem, 1.3rem + 1.5vw, 2.7rem); font-weight: 320; letter-spacing: -0.03em; line-height: 1.04; }
   .zigzag__intro { margin-top: 1rem; font-size: 1.0625rem; line-height: 1.6; }
+  .zigzag__intro--parrafos :global(p + p) { margin-top: 0.8em; }
   .zigzag__topicos { margin-top: 1.75rem; }
   .zigzag__topicos :global(.topico .acordeon__resumen) { padding: 0.95rem 0; }
   .zigzag__topicos :global(.topico .acordeon__titulo) { font-size: 1.125rem; font-size: clamp(1.1rem, 1rem + 0.35vw, 1.3rem); }

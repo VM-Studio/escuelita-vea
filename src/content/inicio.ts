@@ -13,6 +13,8 @@ export const inicio = {
     nombre: 'La Escuelita',
     fundada: 'Fundada por la profesora Marta Calvo en 1959',
     // Portada (rev. 25-11-2026: se saca «67 años en la Educación por el Arte»; queda La Escuelita, la bajada y la frase)
+    // Rev. 30-11-2026: debajo de «La Escuelita», en cursiva
+    primeraEscuela: 'Primera escuela de educación a través del arte',
     bajadaPortada: 'Centro de expresión infantil y espacio de formación continua',
     frasePortada: 'Un espacio donde los sentidos cobran sentido',
     jardin: { texto: 'Primer Jardín Argentino de Educación por el Arte', anio: '1959' },
@@ -28,7 +30,7 @@ export const inicio = {
     // Carrusel circular (juego y arte): fotos del Jardín, ubicadas en el Inicio
     fotos: [
       'patio-ronda-arena-sombra', 'plastica-masa-muchas-manos', 'juego-paracaidas', 'musica-instrumentos',
-      'plastica-tinta-pez', 'patio-tobogan-cenital', 'juego-tela-azul', 'sala3-espiral-tierra',
+      'plastica-tinta-pez', 'juego-tela-azul', 'sala3-espiral-tierra',
       'patio-baldes-cenital', 'plastica-arcilla-manos', 'edfisica-pelota-palmeras', 'sala2-tunel-arena',
     ],
   },

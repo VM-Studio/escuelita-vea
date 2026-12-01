@@ -100,6 +100,18 @@ import { VIDEOS } from '../../config/sitio';
         <div class="vea__texto">
           <h2 id="vea-titulo" class="vea__titulo" data-titulo-lineas set:html={acento(e.vea.titulo)} />
           <div class="prosa" data-revelar set:html={parrafos(e.vea.texto)} />
+          {/* Rev. 30-11-2026: integrantes de la Comisión */}
+          <div class="vea__comision" data-revelar>
+            <p class="vea__comision-titulo">{e.vea.comision.titulo}</p>
+            <dl class="vea__comision-lista">
+              {e.vea.comision.integrantes.map((x) => (
+                <div class="vea__comision-fila">
+                  <dt>{x.cargo}</dt>
+                  <dd>{x.nombre}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
         </div>
       </div>
       <h3 class="vea__ejes-titulo" data-titulo-lineas>{e.vea.ejesTitulo}</h3>
@@ -206,6 +218,15 @@ import { VIDEOS } from '../../config/sitio';
   .vea__logo { display: flex; flex-direction: column; align-items: flex-start; }
   .vea__anio { margin-top: 1.25rem; font-size: 3.01rem; font-size: clamp(3.01rem, 1.64rem + 3.6vw, 4.2rem); color: var(--rojo); }
   .vea__titulo { font-size: 1.387rem; font-size: var(--t-xl); margin-bottom: 1.275rem; max-width: 22ch; }
+  .vea__comision { margin-top: 1.7rem; }
+  .vea__comision-titulo { font-family: var(--f-titulo); font-size: 1.125rem; font-size: var(--t-md); margin-bottom: 0.6rem; }
+  .vea__comision-fila { padding: 0.7rem 0; border-top: 1px solid rgba(35, 32, 28, 0.14); }
+  .vea__comision-fila dt { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--tinta-suave); }
+  .vea__comision-fila dd { margin: 0.2rem 0 0; font-family: var(--f-titulo); font-size: 1.2rem; line-height: 1.3; }
+  @media (min-width: 40em) {
+    .vea__comision-fila { display: grid; grid-template-columns: 11rem 1fr; grid-gap: 1rem; gap: 1rem; align-items: baseline; }
+    .vea__comision-fila dd { margin: 0; }
+  }
   .vea__ejes-titulo { font-size: 1.26rem; font-size: var(--t-lg); margin-bottom: 1.7rem; }
   .vea__ejes { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr; grid-gap: 1.25rem; gap: 1.25rem; }
   .vea-eje { padding: 1.275rem; border: 1px solid rgba(35, 32, 28, 0.14); border-radius: var(--radio-lg); background: #fffdf8; }

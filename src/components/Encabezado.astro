@@ -1,6 +1,6 @@
 ---
 import { NAV, NIVELES } from '../config/sitio';
-import LogoCircular from './LogoCircular.astro';
+import LogosNiveles from './LogosNiveles.astro';
 
 interface Props { sobreHero?: boolean }
 const { sobreHero = false } = Astro.props;
@@ -11,9 +11,9 @@ const idSub = (texto: string) => `submenu-${texto.toLowerCase().normalize('NFD')
 ---
 <header class:list={['encabezado', { 'encabezado--hero': sobreHero }]} data-encabezado>
   <div class="encabezado__barra contenedor">
-    {/* Un solo logo: el circular de La Escuelita (Jardín + Primaria), lleva al Inicio (rev. 25-11-2026) */}
+    {/* Logos por separado: Jardín y al lado Primaria; llevan al Inicio (rev. 30-11-2026, reemplaza al circular) */}
     <a href="/" class="encabezado__logo" aria-label="La Escuelita · Inicio">
-      <span class="marca"><LogoCircular alto={84} decorativo prioridad /></span>
+      <span class="marca"><LogosNiveles alto={84} decorativo prioridad /></span>
     </a>
 
     <nav class="nav" aria-label="Principal">
@@ -126,10 +126,14 @@ const idSub = (texto: string) => `submenu-${texto.toLowerCase().normalize('NFD')
     justify-content: space-between;
   }
   .marca { display: flex; align-items: center; }
-  /* Logo circular: más chico en celulares para que entre la barra */
-  .marca :global(.logo-circular img) { height: 62px !important; width: 62px !important; }
+  /* Logos del Jardín y de la Primaria: más chicos en celulares para que entre la barra */
+  .marca :global(.logos-niveles__jardin) { height: 60px !important; }
+  .marca :global(.logos-niveles__primaria img) { height: 52px !important; }
+  .marca :global(.logos-niveles__sep) { margin: 0 0.55rem; }
   @media (min-width: 48em) {
-    .marca :global(.logo-circular img) { height: 84px !important; width: 84px !important; }
+    .marca :global(.logos-niveles__jardin) { height: 80px !important; }
+    .marca :global(.logos-niveles__primaria img) { height: 69px !important; }
+    .marca :global(.logos-niveles__sep) { margin: 0 0.8rem; }
   }
   .encabezado__logo {
     display: block;

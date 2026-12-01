@@ -360,7 +360,7 @@ export const fotos = [
     id: 'sala2-tunel-arena', nivel: 'jardin', carpeta: 'TALLER DE 2', archivo: 'jardin/TALLER DE 2/10-T2.jpg',
     ve: 'Dos chicos de 2 años asoman sonriendo desde un túnel rojo en la arena.',
     alt: 'Dos chicos del Taller de 2 asoman sonriendo desde un túnel en la arena.',
-    usos: ['Jardín · Nuestras salas — Taller de 2', 'Inicio · carrusel circular (“El juego y el arte son su lenguaje natural.”)'],
+    usos: ['Inicio · carrusel circular (“El juego y el arte son su lenguaje natural.”)'],
     porque: 'Foto de la carpeta TALLER DE 2; juego y descubrimiento.',
     foco: '50% 50%',
   },
@@ -376,7 +376,7 @@ export const fotos = [
     id: 'sala4-dibujo-propio', nivel: 'jardin', carpeta: 'TALLER DE 4', archivo: 'jardin/TALLER DE 4/4-T4.jpeg',
     ve: 'Un nene sonríe parado junto a su dibujo grande en tinta, colgado en la pared azul.',
     alt: 'Un nene sonríe junto a su dibujo grande en tinta, colgado en la pared del taller.',
-    usos: ['Jardín · Nuestras salas — Taller de 4', 'Inicio · rastro de fotos en el hero (solo desktop, al mover el mouse)'],
+    usos: ['Inicio · rastro de fotos en el hero (solo desktop, al mover el mouse)'],
     porque: 'Foto de la carpeta TALLER DE 4; el dibujo organiza el esquema corporal.',
     foco: '50% 45%',
   },
@@ -935,7 +935,7 @@ export const fotos = [
     id: 'equipo-docente-hoy', nivel: 'jardin', carpeta: 'EQUIPO', archivo: 'revision-19-11/marta-calvo/17-HISTORICAS.jpeg',
     ve: 'El equipo docente posa en grupo delante de un gran mural de retratos pintados por los chicos.',
     alt: 'El equipo docente de La Escuelita posa en grupo delante de un gran mural de retratos pintados por los chicos.',
-    usos: ['Nuestro equipo · foto del equipo'], porque: 'Enviada en la carpeta MARTA CALVO; es una foto del equipo, por eso acompaña la página del equipo.', foco: '50% 45%',
+    usos: [], porque: 'Enviada en la carpeta MARTA CALVO; es una foto del equipo, por eso acompaña la página del equipo.', foco: '50% 45%',
   },
   {
     id: 'comunidad-ronda-terraza', nivel: 'primaria', carpeta: 'COMUNIDAD', archivo: 'revision-19-11/comunidad/terraza3.jpeg',
@@ -979,6 +979,37 @@ export const fotos = [
     ve: 'Una maestra con guitarra frente a una ronda de chicos sentados en el piso; en la pared, dibujos colgados.',
     alt: 'Una maestra toca la guitarra frente a una ronda de chicos y chicas sentados en el piso, con dibujos colgados en la pared.',
     usos: ['Proyecto pedagógico · eje “El Rol del Docente” (segunda foto)'], porque: 'Enviada por la escuela para este eje.', foco: '50% 50%',
+  },
+  // Rev. 30-11-2026 (devolución de la escuela, carpeta «Cambios 30-11»)
+  {
+    id: 'equipo-jardin', nivel: 'jardin', carpeta: 'EQUIPO', archivo: 'revision-30-11/equipo-jardin.jpeg',
+    ve: 'El equipo del Jardín, sonriente, reunido en el patio de arena bajo los árboles, unos sentados y otros parados.',
+    alt: 'El equipo del Jardín de La Escuelita reunido y sonriente en el patio, bajo los árboles.',
+    usos: ['Nuestro equipo · foto del equipo del Jardín'], porque: 'Enviada por la escuela («FOTO NUESTRO EQUIPO JARDIN») para reemplazar la foto anterior del equipo.', foco: '50% 45%',
+  },
+  {
+    id: 'equipo-primaria', nivel: 'primaria', carpeta: 'EQUIPO', archivo: 'revision-30-11/equipo-primaria.jpeg',
+    ve: 'El equipo de la Primaria posa en grupo en el patio, delante de una enredadera con flores fucsias.',
+    alt: 'El equipo de la Primaria de La Escuelita posa en grupo en el patio, delante de una enredadera florecida.',
+    usos: ['Nuestro equipo · foto del equipo de la Primaria'], porque: 'Enviada por la escuela («FOTO NUESTRO EQUIPO PRIMARIA») para reemplazar la foto anterior del equipo.', foco: '50% 60%',
+  },
+  {
+    id: 'taller2-masa-mesa-roja', nivel: 'jardin', carpeta: 'TALLER DE 2', archivo: 'revision-30-11/taller-2.png',
+    ve: 'Chicos y chicas del Taller de 2 amasan masa amarilla alrededor de una mesa larga roja, con sus maestras.',
+    alt: 'Chicos y chicas del Taller de 2 amasan masa amarilla alrededor de una mesa larga, acompañados por sus maestras.',
+    usos: ['Jardín · Nuestros talleres — Taller de 2'], porque: 'Enviada por la escuela («Foto cambio JARDÍN TALLER 2»).', foco: '50% 50%',
+  },
+  {
+    id: 'taller4-ronda-dibujo', nivel: 'jardin', carpeta: 'TALLER DE 4', archivo: 'revision-30-11/taller-4.png',
+    ve: 'Chicos y chicas del Taller de 4 sentados en ronda en sillitas rojas; al fondo, un dibujo grande de una figura humana sobre un atril rojo.',
+    alt: 'Chicos y chicas del Taller de 4 sentados en ronda alrededor de un dibujo grande de una figura humana.',
+    usos: ['Jardín · Nuestros talleres — Taller de 4'], porque: 'Enviada por la escuela («Foto cambio JARDÍN TALLER 4»).', foco: '50% 45%',
+  },
+  {
+    id: 'comunidad-graduados', nivel: 'primaria', carpeta: 'COMUNIDAD', archivo: 'revision-30-11/comunidad-graduados.jpeg',
+    ve: 'Graduados y graduadas de La Escuelita junto a docentes, frente a un mural pintado y bajo un cartel con la frase de Marta Calvo sobre la infancia.',
+    alt: 'Graduados y graduadas de La Escuelita junto a docentes, frente a un mural pintado por los chicos.',
+    usos: ['Comunidad · introducción (fotos)'], porque: 'Enviada por la escuela («Foto sumar en Comunidad»): foto de graduados.', foco: '50% 60%',
   },
 ].filter((f) => f.usos.length > 0);
 

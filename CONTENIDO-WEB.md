@@ -22,6 +22,8 @@ Cómo leerlo:
 
 **La Escuelita**
 
+*Primera escuela de educación a través del arte*
+
 Centro de expresión infantil y espacio de formación continua
 
 Un espacio donde los sentidos cobran sentido
@@ -207,6 +209,15 @@ sentido de pertenencia en la institución. Tras ser presidida por su fundadora h
 presidencia actual fue asumida por quien se desempeñaba como vicepresidente hasta dicha fecha. Este
 paso asegura la continuidad del modelo que sostenemos desde hace casi 70 años.
 
+La Comisión de V.E.A está integrada por:
+
+- **Presidenta:** Nora Silvia Cassinelli
+- **Vicepresidente:** Pedro Chemes
+- **Secretaria:** Maria Cristina Castagnino
+- **Tesorera:** Susana Gonzalez
+- **Vocales:** María Laura Pérez, Maria Alejandra Chemes, Mariana Gaitan, Pedro Guillone, Soledad Perotti
+- **Revisores de Cuentas:** Rafaela Bitran y Alicia Cuestas
+
 ### Proyectos educativos y ejes de acción de V.E.A.
 
 **Consolidación pedagógica:** Fortalecimiento continuo de la Educación por el Arte en el Nivel
@@ -276,7 +287,6 @@ constante a los adultos.
 ## Nuestro equipo
 
 **Fundadora:** Profesora Marta Calvo
-**Asesora institucional:** Nora Cassinelli
 
 | Nivel Inicial (Jardín) | Nivel Primario |
 | --- | --- |
@@ -284,6 +294,9 @@ constante a los adultos.
 | Vicedirección: Mercedes Ramognini | Vicedirección: Marina Rusiñol |
 | Coordinación Pedagógica: Anastasia Moench Pla | Coordinación Pedagógica: Guillermina Eizmendi |
 | Psicóloga: Lucía Rogari | Psicólogas: Alicia Cuestas y Luciana Cantisani |
+| Asesora institucional: Nora Silvia Cassinelli | Asesora de lenguajes expresivos: Leni Bitrán |
+|  | Asesora del área de Ciencias Sociales: Cecilia Miguez |
+|  | Asesora de Matemáticas, Ciencias Naturales y Educación Sexual Integral (ESI): Alejandra Almirón |
 
 > NOTA DE DISEÑO: presentar primero al plantel humano para generar cercanía (organigrama cálido,
 > no una tabla fría).
@@ -345,15 +358,20 @@ técnicas específicas del taller.
 
 ### Equipo Psicológico → Modelo de Intervención Psicológica
 
+> REVISIÓN DE LA ESCUELA (30-11-2026, "Devolución de La Escuelita - cambios texto y fotos").
+
 La institución fue pionera en incluir la figura del psicólogo como parte necesaria del Equipo de
-Conducción, tanto en el Jardín como en la Primaria. Nuestro modelo se aleja del tradicional
-"gabinete psicológico" reactivo: aquí la psicología está integrada al quehacer cotidiano del niño,
-del docente y de la familia.
+Conducción, tanto en el Jardín como en la Primaria. Las psicólogas trabajan dentro del equipo de
+coordinación participando de la reflexión y planteo de estrategias, tanto individuales como
+grupales. Están disponibles y en contacto directo con los chicos y chicas, familias y docentes. con
+un enfoque preventivo, de detección precoz y acompañamiento en los obstáculos y conflictos que
+pudieran surgir. En la Escuelita el psicólogo está disponible, observa. Intercambia con maestros y
+familias, forma parte del equipo de coordinación
 
 **Enfoque preventivo:** Trabaja en contacto directo y diario mediante la observación, la detección
 precoz y el acompañamiento ante obstáculos o conflictos antes de su instalación definitiva.
 
-**Participación estratégica:** Integra el Equipo de Coordinación y aporta una perspectiva clave
+**Participación estratégica:** Integra el Equipo de Coordinación y aporta su propia perspectiva clave
 para la reflexión grupal e individual.
 
 **Dispositivos de acompañamiento:** Sostiene un lazo continuo con el entorno familiar a través de
@@ -527,7 +545,7 @@ propicio que alberga, contiene y ayuda a crecer desde la riqueza interna.
 
 Materiales como crayones, masa, témpera, arcilla, tinta china, anilinas y la técnica de collage
 forman parte del taller cotidiano. Estos elementos se articulan de manera constante con los
-talleres específicos de Música, Juego Dramático, Educación Física y los espacios literarios.
+talleres de Música, Juego Dramático, Educación Física y los espacios literarios.
 
 ## Nuestros talleres: la evolución del aprendizaje
 
@@ -542,23 +560,24 @@ Cuando las niñas y niños llegan al taller de dos años, se encuentran en una e
 comenzar el proceso de socialización que representa el jardín.
 
 **Proceso de Adaptación:** Este pasaje del núcleo familiar primario a la escuela cuenta con el
-acompañamiento de las familias o adultos referentes. Es un camino que respeta el tiempo necesario
+acompañamiento a las familias o adultos referentes. Es un camino que respeta el tiempo necesario
 para que cada niño y familia establezcan un sólido vínculo de confianza y afecto.
 
-**Exploración de Materiales:** Los diferentes materiales con sus múltiples posibilidades son la
-consigna. Se acompaña la exploración y la expresión mediante técnicas que se repiten y complejizan
+**Exploración de Materiales:** Los diferentes materiales con sus múltiples posibilidades son, en un
+principio, la consigna misma. Se acompaña la exploración y la expresión mediante técnicas que se repiten y complejizan
 a lo largo de todo el jardín.
 
 **El Lenguaje de Signos:** El dibujo muestra con claridad un lenguaje de signos. En sus garabatos,
 primero desordenados fruto de la descarga, comienzan a emerger puntos y líneas hasta cerrar formas.
-Lo que surge del movimiento como un gesto espontáneo se organiza en la hoja y cobra sentido para un
-otro que lo recibe con amor.
+Lo que surge del movimiento como un gesto espontáneo se organiza en la hoja y cobra sentido para el
+niño y para aquel que lo registra, recibe y valora con amor.
 
-**Talleres Específicos y Rutina:** Una vez construido un vínculo de afecto y seguridad con sus
-maestras cotidianas, se suma una vez por semana el Taller de Música y una vez por semana el Taller
-de Juego Dramático. Los mismos docentes acompañan su crecimiento a lo largo de los años. La
-construcción de una rutina contenedora les otorga la seguridad para apropiarse del espacio desde el
-disfrute.
+**El taller cotidiano y los talleres de música y juego dramático:** Una vez construido un vínculo de afecto y seguridad con sus maestras cotidianas, se suma una vez por
+semana el Taller de Música y una vez por semana el Taller de Juego Dramático. Los mismos docentes
+acompañan su crecimiento a lo largo de los años. La construcción de una rutina contenedora les
+otorga la seguridad para apropiarse del espacio desde el disfrute y la seguridad que da el ritmo de
+una rutina, que siempre se vuelve a encontrar. Sobre todo en los más pequeños con su construcción
+aún precaria del tiempo.
 
 ### Taller de 3 — Autoafirmación y rutina confiable
 
@@ -639,7 +658,7 @@ la doble jornada, bajo una rutina de tiempos y ritmos muy cuidados. El trabajo g
 crecimiento singular, lo que afianza la tolerancia a la frustración, la capacidad de reparación, la
 escucha atenta y el disfrute con pares.
 
-## Nuestros lenguajes (talleres específicos)
+## Plástica, música y juego dramático
 
 > NOTA DE DISEÑO: cinco acordeones colapsables e independientes. Solo se ven los 5 títulos limpios
 > con un símbolo (+) al costado; el texto se abre suavemente hacia abajo, de a uno.
@@ -681,8 +700,14 @@ potencia.
 
 La música constituye el vehículo natural de la expresión infantil, un vínculo sonoro que se forma
 desde la vida intrauterina a través del lenguaje cantado y la fuerte significación afectiva del
-canto materno. El propósito del taller es enriquecer ese lazo, y utilizarlo como un promotor lúdico
-de esquemas de comunicación indispensables para la integración grupal y social.
+canto materno.
+
+Lo primero es el canto, el uso de la voz que es nuestro primer instrumento. Conocerla y despegarla.
+Con el tiempo el objetivo será lograr el canto grupal. Las canciones nuevas siempre alternando con
+nuestro cancionero popular tradicional y sus bellas rondas tomados de la mano.
+
+El propósito del taller es enriquecer ese lazo, y utilizarlo como un promotor lúdico de esquemas de
+comunicación indispensables para la integración grupal y social.
 
 **Jugar Cantando:** Cantar mientras se juega involucra profundamente al niño, quien compromete su
 cuerpo y su sensibilidad. A través de la experiencia se trabajan nociones temporales, alturas,
@@ -833,7 +858,7 @@ chicos de nuevo ingreso concurren juntos durante unos días. De esta manera cons
 mutuo para fortalecerse antes de sumarse a los compañeros que vienen desde el taller de 2.
 
 **Taller de 4:** Además de los encuentros individuales para conocer a su maestra y la escuela, los
-niños realizan un breve taller específico. Este espacio les permite familiarizarse de forma
+niños realizan un breve taller. Este espacio les permite familiarizarse de forma
 práctica con los materiales y las dinámicas cotidianas de La Escuelita.
 
 ## Horarios del Nivel Inicial

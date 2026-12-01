@@ -1,0 +1,37 @@
+---
+// Logos por separado: el del Jardín y, al lado, el de la Primaria (devolución de la escuela, rev. 30-11-2026).
+// Reemplaza al logo circular en el navbar y en el loader. Son los mismos archivos que usa el pie:
+//  · Jardín   → public/logos/la-escuelita-sinfondo(-sm).png (vía Logo.astro)
+//  · Primaria → public/logos/primaria-pie.{webp,png} (original en _material/logos/originales/logo-secundaria.png)
+// No se redibujan ni recolorean: solo se escalan por alto.
+import Logo from './Logo.astro';
+
+interface Props { alto?: number; class?: string; decorativo?: boolean; prioridad?: boolean }
+const { alto = 84, class: clase = '', decorativo = false, prioridad = false } = Astro.props;
+// El logo de la Primaria es casi cuadrado y su dibujo es más compacto: un poco más bajo para que pesen parecido.
+const altoPrimaria = Math.round(alto * 0.86);
+const anchoPrimaria = Math.round((284 / 300) * altoPrimaria);
+---
+<span class:list={['logos-niveles', clase]}>
+  <Logo nivel="jardin" alto={alto} decorativo={decorativo} prioridad={prioridad} class="logos-niveles__jardin" />
+  <span class="logos-niveles__sep" aria-hidden="true"></span>
+  <picture class="logos-niveles__primaria">
+    <source srcset="/logos/primaria-pie.webp" type="image/webp" />
+    <img
+      src="/logos/primaria-pie.png"
+      width={anchoPrimaria}
+      height={altoPrimaria}
+      alt={decorativo ? '' : 'Instituto La Escuelita — Escuela Primaria'}
+      decoding="async"
+      loading={prioridad ? 'eager' : 'lazy'}
+      style={`height:${altoPrimaria}px;width:auto`}
+    />
+  </picture>
+</span>
+
+<style>
+  .logos-niveles { display: flex; align-items: center; line-height: 0; }
+  .logos-niveles__primaria { display: block; }
+  .logos-niveles__primaria img { display: block; max-width: none; }
+  .logos-niveles__sep { flex: none; width: 1px; height: 60%; min-height: 28px; margin: 0 0.75rem; background: rgba(35, 32, 28, 0.22); align-self: center; }
+</style>

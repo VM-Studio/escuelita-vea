@@ -60,6 +60,7 @@ const precargar = esc && cel ? [
           </picture>
         </span>
       </h1>
+      <p class="portada__primera" data-hero-resto>{p.presentacion.primeraEscuela}</p>
       <p class="portada__bajada" data-hero-resto>{p.presentacion.bajadaPortada}</p>
       <p class="portada__frase" data-hero-resto>{p.presentacion.frasePortada}</p>
     </div>
@@ -213,7 +214,9 @@ const precargar = esc && cel ? [
   }
   .portada__etiqueta img { display: block; width: 100%; height: auto; }
   .portada__etiqueta .cinta { top: -0.6rem; }
-  .portada__bajada { margin: 1.3rem auto 0; max-width: 34ch; color: #fff; font-size: 0.8125rem; font-size: clamp(0.8125rem, 0.72rem + 0.35vw, 1.0625rem); font-weight: 650; letter-spacing: 0.12em; text-transform: uppercase; line-height: 1.5; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 18px rgba(0, 0, 0, 0.5); }
+  /* Rev. 30-11-2026: «Primera escuela de educación a través del arte», en cursiva, debajo de La Escuelita */
+  .portada__primera { margin: 1.1rem auto 0; max-width: 32ch; color: #fff; font-family: var(--f-titulo); font-style: italic; font-weight: 400; font-size: 1.3rem; font-size: clamp(1.3rem, 1rem + 1.1vw, 2.05rem); line-height: 1.2; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45), 0 4px 24px rgba(0, 0, 0, 0.55); }
+  .portada__bajada { margin: 1.1rem auto 0; max-width: 34ch; color: #fff; font-size: 0.8125rem; font-size: clamp(0.8125rem, 0.72rem + 0.35vw, 1.0625rem); font-weight: 650; letter-spacing: 0.12em; text-transform: uppercase; line-height: 1.5; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 18px rgba(0, 0, 0, 0.5); }
   .portada__frase { margin: 0.8rem auto 0; max-width: 30ch; color: #fff; font-family: var(--f-titulo); font-style: italic; font-size: 1.2rem; font-size: clamp(1.2rem, 0.95rem + 0.9vw, 1.75rem); line-height: 1.3; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4), 0 4px 24px rgba(0, 0, 0, 0.5); }
   /* Marcas de avance: una rayita por foto */
   .portada__marcas { position: absolute; z-index: 2; left: 50%; bottom: 2rem; transform: translateX(-50%); display: flex; list-style: none; margin: 0; padding: 0; }

@@ -76,7 +76,7 @@ const equivalencias = [
 ];
 const faltan = [];
 for (const f of fragmentos) {
-  const n = norm(f).replace(/\.$/, '').replace(/^([^:]{2,40}): /, (m, et) => (todo.includes(norm(et)) ? '' : m));
+  const n = norm(f).replace(/\.$/, '').replace(/^([^:]{2,90}): /, (m, et) => (todo.includes(norm(et)) ? '' : m));
   if (equivalencias.some(([re]) => re.test(f))) continue;
   if (!todo.includes(n)) faltan.push(f);
 }

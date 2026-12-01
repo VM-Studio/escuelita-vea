@@ -2,26 +2,31 @@
 export const equipo = {
   titulo: 'Nuestro equipo',
   fundadora: { cargo: 'Fundadora', nombre: 'Profesora Marta Calvo' },
-  asesora: { cargo: 'Asesora institucional', nombre: 'Nora Cassinelli' },
   niveles: [
     {
       nivel: 'Nivel Inicial (Jardín)',
       clave: 'jardin',
+      foto: 'equipo-jardin', foco: '50% 45%',
       personas: [
         { cargo: 'Dirección', nombre: 'Cristina Castagnino' },
         { cargo: 'Vicedirección', nombre: 'Mercedes Ramognini' },
         { cargo: 'Coordinación Pedagógica', nombre: 'Anastasia Moench Pla' },
         { cargo: 'Psicóloga', nombre: 'Lucía Rogari' },
+        { cargo: 'Asesora institucional', nombre: 'Nora Silvia Cassinelli' },
       ],
     },
     {
       nivel: 'Nivel Primario',
       clave: 'primaria',
+      foto: 'equipo-primaria', foco: '50% 60%',
       personas: [
         { cargo: 'Dirección', nombre: 'María Laura Pérez' },
         { cargo: 'Vicedirección', nombre: 'Marina Rusiñol' },
         { cargo: 'Coordinación Pedagógica', nombre: 'Guillermina Eizmendi' },
         { cargo: 'Psicólogas', nombre: 'Alicia Cuestas y Luciana Cantisani' },
+        { cargo: 'Asesora de lenguajes expresivos', nombre: 'Leni Bitrán' },
+        { cargo: 'Asesora del área de Ciencias Sociales', nombre: 'Cecilia Miguez' },
+        { cargo: 'Asesora de Matemáticas, Ciencias Naturales y Educación Sexual Integral (ESI)', nombre: 'Alejandra Almirón' },
       ],
     },
   ],
@@ -70,10 +75,10 @@ export const equipo = {
         copete: 'Una mirada pionera y preventiva integrada al día a día escolar, que acompaña el crecimiento de las infancias y sus entornos.',
         titulo: 'Modelo de Intervención Psicológica',
         intro:
-          'La institución fue pionera en incluir la figura del psicólogo como parte necesaria del Equipo de Conducción, tanto en el Jardín como en la Primaria. Nuestro modelo se aleja del tradicional "gabinete psicológico" reactivo: aquí la psicología está integrada al quehacer cotidiano del niño, del docente y de la familia.',
+          'La institución fue pionera en incluir la figura del psicólogo como parte necesaria del Equipo de Conducción, tanto en el Jardín como en la Primaria. Las psicólogas trabajan dentro del equipo de coordinación participando de la reflexión y planteo de estrategias, tanto individuales como grupales. Están disponibles y en contacto directo con los chicos y chicas, familias y docentes. con un enfoque preventivo, de detección precoz y acompañamiento en los obstáculos y conflictos que pudieran surgir. En la Escuelita el psicólogo está disponible, observa. Intercambia con maestros y familias, forma parte del equipo de coordinación',
         puntos: [
           { etiqueta: 'Enfoque preventivo', texto: 'Trabaja en contacto directo y diario mediante la observación, la detección precoz y el acompañamiento ante obstáculos o conflictos antes de su instalación definitiva.' },
-          { etiqueta: 'Participación estratégica', texto: 'Integra el Equipo de Coordinación y aporta una perspectiva clave para la reflexión grupal e individual.' },
+          { etiqueta: 'Participación estratégica', texto: 'Integra el Equipo de Coordinación y aporta su propia perspectiva clave para la reflexión grupal e individual.' },
           { etiqueta: 'Dispositivos de acompañamiento', texto: 'Sostiene un lazo continuo con el entorno familiar a través de entrevistas, grupos de reflexión, asesoramiento y reuniones individuales o grupales.' },
         ],
       },
