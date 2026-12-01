@@ -62,6 +62,22 @@ export const VIDEOS = {
   reconocimientoMartaCalvo: 'https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MDA5MjcyMjA3NDc3MTc5?story_media_id=3475384103585750305_44949379596',
 } as const;
 
+// Pop up de la Colonia de verano 2027 (pedido de la escuela, 01-12-2026). Aparece al entrar a la web, una vez por
+// visita, hasta el 4 de enero de 2027 inclusive (hora argentina). Pasada esa fecha no aparece más, aunque no se
+// vuelva a publicar la web. Textos tal cual los mandó la escuela; el botón abre el WhatsApp del Jardín.
+export const AVISO_COLONIA = {
+  activo: true,
+  hasta: '2027-01-05T00:00:00-03:00', // deja de mostrarse a partir de este momento
+  volanta: 'Colonia de verano 2027',
+  titulo: 'Verano en La Escuelita',
+  bajada: 'Jugar, explorar y crear al sol',
+  datos: ['4 al 15 de enero', '10 a 14 h', '2 a 5 años'],
+  texto: 'Pintura, juegos de agua y juego en grupo con las docentes de La Escuelita.',
+  boton: 'Quiero inscribirme',
+  nota: 'Inscripción hasta el 30/12 · Consultá valores por WhatsApp',
+  mensajeWhatsApp: 'Hola, quería consultar por la Colonia de verano 2027.',
+} as const;
+
 // Interruptores de contenido pendiente de aprobación.
 export const PUBLICAR = {
   videoRapDelLitio: false, // hasta confirmar autorización y grado

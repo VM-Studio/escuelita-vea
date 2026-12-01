@@ -56,7 +56,7 @@ async function iniciar() {
     const escritorio = window.matchMedia('(hover: hover) and (pointer: fine) and (min-width: 1024px)').matches;
     if (escritorio) {
       const { default: Lenis } = await import('lenis');
-      const lenis = new Lenis({ duration: 1.1, smoothWheel: true, wheelMultiplier: 1, touchMultiplier: 1, autoRaf: false, allowNestedScroll: true, prevent: (n: HTMLElement) => !!n.closest('iframe, .pswp, [data-menu]') });
+      const lenis = new Lenis({ duration: 1.1, smoothWheel: true, wheelMultiplier: 1, touchMultiplier: 1, autoRaf: false, allowNestedScroll: true, prevent: (n: HTMLElement) => !!n.closest('iframe, .pswp, [data-menu], [data-aviso]') });
       lenisRef = lenis;
       html.classList.add('lenis');
       lenis.on('scroll', ScrollTrigger.update);

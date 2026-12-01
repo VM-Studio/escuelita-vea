@@ -31,7 +31,7 @@ export const inicio = {
     fotos: [
       'patio-ronda-arena-sombra', 'plastica-masa-muchas-manos', 'juego-paracaidas', 'musica-instrumentos',
       'plastica-tinta-pez', 'juego-tela-azul', 'sala3-espiral-tierra',
-      'patio-baldes-cenital', 'plastica-arcilla-manos', 'edfisica-pelota-palmeras', 'sala2-tunel-arena',
+      'patio-baldes-cenital', 'plastica-arcilla-manos', 'edfisica-pelota-palmeras', 'jardin-tiza-piso',
     ],
   },
   lineaDeTiempo: {

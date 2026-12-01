@@ -1,0 +1,148 @@
+---
+// Pop up de la Colonia de verano 2027 (pedido de la escuela, 01-12-2026).
+// · Aparece al entrar a la web, una vez por visita (sessionStorage), después del loader.
+// · Solo hasta AVISO_COLONIA.hasta (4 de enero de 2027 inclusive): lo controla el navegador con la fecha del día,
+//   así se va solo aunque no se vuelva a publicar. Si se publica después de esa fecha, ni siquiera se incluye.
+// · Sin JS no aparece (es un agregado; el contenido de la web no depende de él).
+// · Se cierra con la cruz, con Escape, tocando afuera o al ir al WhatsApp.
+import { AVISO_COLONIA as A, NIVELES } from '../config/sitio';
+import Boton from './Boton.astro';
+import Mancha from './Mancha.astro';
+
+const vigente = A.activo && Date.now() < new Date(A.hasta).getTime();
+const whatsapp = `${NIVELES.jardin.whatsapp}?text=${encodeURIComponent(A.mensajeWhatsApp)}`;
+---
+{vigente && (
+  <div class="aviso" data-aviso data-aviso-hasta={A.hasta} hidden>
+    <div class="aviso__velo" data-aviso-cerrar aria-hidden="true"></div>
+    <div class="aviso__hoja" role="dialog" aria-modal="true" aria-labelledby="aviso-titulo" aria-describedby="aviso-texto" data-aviso-hoja>
+      <Mancha forma="a" color="arena" class="aviso__mancha aviso__mancha--arriba" />
+      <Mancha forma="c" color="verde" class="aviso__mancha aviso__mancha--abajo" opacidad={0.6} />
+      <button type="button" class="aviso__cerrar" data-aviso-cerrar>
+        <span class="sr-only">Cerrar</span>
+        <span class="aviso__x" aria-hidden="true"></span>
+      </button>
+      <div class="aviso__cuerpo">
+        <p class="t-volanta aviso__volanta">{A.volanta}</p>
+        <h2 class="aviso__titulo" id="aviso-titulo">{A.titulo}</h2>
+        <p class="t-frase aviso__bajada">{A.bajada}</p>
+        <ul class="aviso__datos">
+          {A.datos.map((d) => <li>{d}</li>)}
+        </ul>
+        <p class="aviso__texto" id="aviso-texto">{A.texto}</p>
+        <Boton href={whatsapp} variante="rojo" tamano="grande" externo class="aviso__boton" data-aviso-ir>{A.boton}</Boton>
+        <p class="aviso__nota">{A.nota}</p>
+      </div>
+    </div>
+  </div>
+)}
+
+<style>
+  .aviso {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 900; /* arriba del header (50) y del WhatsApp (40); debajo del loader (1000) */
+    display: flex; align-items: center; justify-content: center;
+    padding: 1rem;
+    padding: max(1rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+  }
+  .aviso[hidden] { display: none; }
+  .aviso__velo {
+    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(35, 32, 28, 0.55);
+    opacity: 0;
+    transition: opacity 0.45s var(--ease-suave);
+  }
+  .aviso__hoja {
+    position: relative;
+    width: 100%;
+    max-width: 33rem;
+    max-height: 100%;
+    overflow: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    background-color: var(--papel);
+    background-image: url('/textura-papel.png');
+    border-radius: 1.25rem;
+    box-shadow: 0 2px 2px rgba(60, 40, 20, 0.08), 0 40px 80px -30px rgba(35, 25, 15, 0.6);
+    text-align: center;
+    opacity: 0;
+    transform: translate3d(0, 1.25rem, 0) scale(0.97);
+    transition: opacity 0.5s var(--ease-out), transform 0.6s var(--ease-out);
+  }
+  .aviso.is-abierto .aviso__velo { opacity: 1; }
+  .aviso.is-abierto .aviso__hoja { opacity: 1; transform: none; }
+  :global(html.reducido) .aviso__hoja, :global(html.liviano) .aviso__hoja { transform: none; }
+
+  .aviso__hoja :global(.aviso__mancha) { width: 15rem; height: 15rem; }
+  .aviso__hoja :global(.aviso__mancha--arriba) { top: -5.5rem; right: -5rem; transform: rotate(-12deg); }
+  .aviso__hoja :global(.aviso__mancha--abajo) { bottom: -7rem; left: -6rem; transform: rotate(18deg); }
+
+  .aviso__cuerpo { position: relative; z-index: 1; padding: 2.75rem 1.5rem 1.75rem; }
+  @media (min-width: 30em) { .aviso__cuerpo { padding: 3.1rem 2.5rem 2.1rem; } }
+
+  .aviso__cerrar {
+    position: absolute; top: 0.6rem; right: 0.6rem; z-index: 2;
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 2.75rem; height: 2.75rem;
+    padding: 0; border: 0; border-radius: 50%;
+    background: transparent;
+    color: var(--tinta);
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.3s var(--ease-out);
+  }
+  @media (hover: hover) { .aviso__cerrar:hover { background: rgba(250, 246, 238, 0.7); transform: rotate(90deg); } }
+  .aviso__cerrar:focus-visible { outline: 2px solid var(--tinta); outline-offset: 2px; }
+  .aviso__x { position: relative; width: 1.25rem; height: 1.25rem; }
+  .aviso__x::before, .aviso__x::after {
+    content: ''; position: absolute; left: 0; top: 50%;
+    width: 100%; height: 2px; margin-top: -1px;
+    background: currentColor; border-radius: 2px;
+  }
+  .aviso__x::before { transform: rotate(45deg); }
+  .aviso__x::after { transform: rotate(-45deg); }
+
+  .aviso__volanta { color: var(--tinta-suave); }
+  .aviso__titulo {
+    margin-top: 0.7rem;
+    font-family: var(--f-titulo);
+    font-size: 2rem;
+    font-size: clamp(1.85rem, 1.2rem + 2.6vw, 2.6rem);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+  }
+  .aviso__bajada {
+    margin-top: 0.55rem;
+    font-size: 1.25rem;
+    font-size: clamp(1.15rem, 1rem + 0.6vw, 1.4rem);
+    color: var(--bordo);
+  }
+  .aviso__datos {
+    display: flex; flex-wrap: wrap; justify-content: center;
+    list-style: none;
+    margin: 1.3rem -0.25rem 0; padding: 0;
+  }
+  .aviso__datos li {
+    margin: 0.25rem;
+    padding: 0.45rem 0.95rem 0.5rem;
+    border-radius: 999px;
+    background: var(--arena);
+    font-size: 0.9375rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--tinta);
+  }
+  .aviso__texto {
+    max-width: 24rem;
+    margin: 1.2rem auto 0;
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    color: var(--tinta-suave);
+  }
+  .aviso__cuerpo :global(.aviso__boton) { width: 100%; margin-top: 1.5rem; }
+  .aviso__nota { margin-top: 0.95rem; font-size: 0.8125rem; line-height: 1.45; color: var(--tinta-suave); }
+
+  @media print { .aviso { display: none !important; } }
+</style>

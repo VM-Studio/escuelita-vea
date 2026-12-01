@@ -515,7 +515,7 @@ html.js .menu-movil .menu-movil__papel { transform: scaleY(0); transition: trans
 html.js .menu-movil.is-abierto .menu-movil__papel { transform: scaleY(1); }
 html.js .menu-movil [data-menu-item] { opacity: 0; transform: translate3d(0, 18px, 0); transition: opacity 0.5s var(--ease-out), transform 0.6s var(--ease-out); transition-delay: calc(0.06s * var(--i, 0) + 0.12s); }
 html.js .menu-movil.is-abierto [data-menu-item] { opacity: 1; transform: none; }
-html.menu-abierto, html.menu-abierto body { overflow: hidden; }
+html.menu-abierto, html.menu-abierto body, html.aviso-abierto, html.aviso-abierto body { overflow: hidden; }
 html.reducido .menu-movil .menu-movil__papel, html.liviano .menu-movil .menu-movil__papel { transform: none; }
 
 /* Chips (mapa de salidas, etiquetas) */

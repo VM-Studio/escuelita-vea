@@ -136,6 +136,13 @@ import { parrafos, acento } from '../../lib/texto';
   .nivel-eq__fila dt { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--tinta-suave); }
   .nivel-eq__fila dd { margin: 0.25rem 0 0; font-family: var(--f-titulo); font-size: 1.375rem; line-height: 1.25; }
   @media (min-width: 48em) { .organigrama__niveles { grid-template-columns: 1fr 1fr; grid-gap: 1.7rem; gap: 1.7rem; } }
+  /* Rev. 01-12-2026: con las dos columnas lado a lado, los renglones de cada nivel se reparten a lo alto de la
+     tarjeta, así el Jardín (menos integrantes) no queda con un espacio vacío abajo. */
+  @media (min-width: 48em) {
+    .nivel-eq { display: flex; flex-direction: column; }
+    .nivel-eq__lista { display: flex; flex-direction: column; flex: 1 0 auto; margin: 0; }
+    .nivel-eq__fila { display: flex; flex-direction: column; justify-content: center; flex: 1 0 auto; }
+  }
   @media (max-width: 47.99em) { .organigrama__ramas { display: none; } .organigrama__niveles { margin-top: 1.7rem; } }
 
   .compromiso__grilla { display: grid; grid-template-columns: 1fr; grid-gap: 1.7rem; gap: 1.7rem; }

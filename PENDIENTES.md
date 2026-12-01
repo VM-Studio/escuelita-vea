@@ -1,5 +1,15 @@
 # Pendientes y supuestos
 
+## 0. Cambios del 01-12-2026 — microcopy nuevo para aprobar
+
+- **Pop up «Colonia de verano 2027»** (`src/components/AvisoColonia.astro`, textos en `AVISO_COLONIA` de
+  `src/config/sitio.ts`). Los textos son los que mandó la escuela. Microcopy nuevo: el mensaje que se precarga al
+  abrir el WhatsApp del Jardín («Hola, quería consultar por la Colonia de verano 2027.») y «Cerrar» (solo para
+  lectores de pantalla, en la cruz). Aparece una vez por visita y deja de aparecer solo el 5-1-2027 (hora argentina).
+- **Favicon**: para que se lea a 16–32 px lleva solo los dibujos de los dos logos (la nena del Jardín y el pájaro de
+  la Primaria), sin las palabras, sin fondo. En el ícono de iPhone (`apple-touch-icon.png`) van sobre el color papel,
+  porque iOS pinta de negro lo transparente.
+
 ## 0. Cambios del 25-11-2026 ("Nuevos cambios WEB") — falta material
 
 - **Logo de la Primaria** (el que se adjuntó en el Drive): no llegó. Dejarlo en `public/logos/primaria-sinfondo.png`

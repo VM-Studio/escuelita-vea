@@ -7,6 +7,7 @@ import Encabezado from '../components/Encabezado.astro';
 import PieSitio from '../components/PieSitio.astro';
 import WhatsAppFlotante from '../components/WhatsAppFlotante.astro';
 import Cargador from '../components/Cargador.astro';
+import AvisoColonia from '../components/AvisoColonia.astro';
 
 interface Props {
   titulo: string;
@@ -64,7 +65,11 @@ const jsonLd = {
     {noIndexar && <meta name="robots" content="noindex, nofollow" />}
     <meta name="theme-color" content="#faf6ee" />
     <meta name="format-detection" content="telephone=no" />
-    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    {/* Favicon (rev. 01-12-2026): los dibujos de los logos del Jardín y de la Primaria, uno al lado del otro, sin fondo */}
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icono-192.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="sitemap" href="/sitemap-index.xml" />
@@ -123,6 +128,7 @@ const jsonLd = {
 
     <PieSitio />
     <WhatsAppFlotante />
+    {!noIndexar && <AvisoColonia />}
 
     <script>
       import '../scripts/interfaz';

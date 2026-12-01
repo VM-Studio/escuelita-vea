@@ -49,4 +49,5 @@ cálido, artesanal, humano. Nada corporativo, nada de plantilla de colegio, nada
 - Movimiento: lento, suave, solo transform/opacity (+clip-path). `prefers-reduced-motion` y "modo
   liviano" (`?liviano` para probarlo) sin Lenis, parallax ni SplitText.
 - Componentes chicos en `src/components/`; datos repetidos en `src/config/sitio.ts`.
+- Pop up de la Colonia de verano 2027: `AVISO_COLONIA` en `src/config/sitio.ts` (se apaga solo el 5-1-2027 o con `activo: false`).
 - No hacer push ni deploy sin pedido explícito. Commits por fase.

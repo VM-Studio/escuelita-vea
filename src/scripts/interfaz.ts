@@ -436,6 +436,68 @@ function portadaTexto() {
   act();
 }
 
+/* ---------- Pop up de la Colonia de verano: una vez por visita, después del loader, hasta la fecha límite ---------- */
+function avisoColonia() {
+  const aviso = $('[data-aviso]');
+  const hoja = $('[data-aviso-hoja]');
+  if (!aviso || !hoja) return;
+  const hasta = new Date(aviso.getAttribute('data-aviso-hasta') || '').getTime();
+  if (!(Date.now() < hasta)) { aviso.parentNode && aviso.parentNode.removeChild(aviso); return; }
+  const CLAVE = 'le-aviso-colonia';
+  try { if (window.sessionStorage.getItem(CLAVE)) return; } catch (e) { /* sin storage: se muestra igual */ }
+  let anterior: HTMLElement | null = null;
+  let abierto = false;
+  const enfocables = () => $$<HTMLElement>('a[href], button:not([disabled])', hoja);
+  const alTeclado = (e: KeyboardEvent) => {
+    if (e.key === 'Escape' || e.key === 'Esc') { e.preventDefault(); cerrar(); return; }
+    if (e.key !== 'Tab') return;
+    const f = enfocables();
+    if (!f.length) return;
+    const primero = f[0], ultimo = f[f.length - 1];
+    if (e.shiftKey && (document.activeElement === primero || !hoja.contains(document.activeElement))) { e.preventDefault(); ultimo.focus(); }
+    else if (!e.shiftKey && document.activeElement === ultimo) { e.preventDefault(); primero.focus(); }
+  };
+  function cerrar() {
+    if (!abierto) return;
+    abierto = false;
+    aviso!.classList.remove('is-abierto');
+    html.classList.remove('aviso-abierto');
+    document.removeEventListener('keydown', alTeclado, true);
+    emitir('le:liberar-scroll');
+    const fin = () => { aviso!.hidden = true; };
+    if (reducido()) fin(); else setTimeout(fin, 500);
+    if (anterior && document.contains(anterior)) anterior.focus({ preventScroll: true } as FocusOptions);
+  }
+  const abrir = () => {
+    if (abierto || html.classList.contains('menu-abierto')) return;
+    abierto = true;
+    try { window.sessionStorage.setItem(CLAVE, '1'); } catch (e) { /* nada */ }
+    anterior = document.activeElement as HTMLElement | null;
+    aviso.hidden = false;
+    html.classList.add('aviso-abierto');
+    emitir('le:bloquear-scroll');
+    document.addEventListener('keydown', alTeclado, true);
+    void aviso.offsetWidth;
+    requestAnimationFrame(() => aviso.classList.add('is-abierto'));
+    const x = $<HTMLElement>('.aviso__cerrar', hoja);
+    if (x) setTimeout(() => x.focus({ preventScroll: true } as FocusOptions), 80);
+  };
+  $$('[data-aviso-cerrar]', aviso).forEach((b) => b.addEventListener('click', cerrar));
+  const ir = $('[data-aviso-ir]', aviso);
+  if (ir) ir.addEventListener('click', () => setTimeout(cerrar, 150));
+  // Esperar a que se retire el loader (si lo hay) y darle un respiro a la página antes de aparecer.
+  const demora = reducido() ? 400 : 900;
+  if (html.classList.contains('con-cargador') && 'MutationObserver' in window) {
+    let listo = false;
+    const seguir = () => { if (listo) return; listo = true; mo.disconnect(); setTimeout(abrir, demora); };
+    const mo = new MutationObserver(() => { if (!html.classList.contains('con-cargador')) seguir(); });
+    mo.observe(html, { attributes: true, attributeFilter: ['class'] });
+    setTimeout(seguir, 3500); // respaldo
+  } else {
+    setTimeout(abrir, demora);
+  }
+}
+
 /* ---------- Volver arriba ---------- */
 function volverArriba() {
   $$<HTMLAnchorElement>('[data-volver-arriba]').forEach((a) => a.addEventListener('click', (e) => {
@@ -462,6 +524,7 @@ function iniciar() {
   portadaSecuencia();
   portadaTexto();
   volverArriba();
+  avisoColonia();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar);
 else iniciar();

@@ -9,7 +9,12 @@ export const comunidad = {
   // Puerta de entrada (no forma parte de la botonera): texto a la izquierda; a la derecha, la frase en letra más chica y fotos
   introduccion: {
     frase: 'Una escuela también se construye alrededor de una mesa, una ronda, un paseo y un hacer en común.',
-    fotos: ['comunidad-ronda-terraza', 'comunidad-ronda-fondo', 'comunidad-graduados'], // rev. 30-11-2026: se suma la foto de graduados
+    // rev. 30-11-2026: se suma la foto de graduados; rev. 01-12-2026: con su epígrafe (pedido de la escuela)
+    fotos: [
+      { id: 'comunidad-ronda-terraza' },
+      { id: 'comunidad-ronda-fondo' },
+      { id: 'comunidad-graduados', pie: 'Graduados de La Escuelita' },
+    ] as { id: string; pie?: string }[],
     texto: [
       'En nuestra institución, la comunidad se encuentra para celebrar, jugar, crear, viajar y compartir. Reunirnos es una forma de hacer lugar, escuchar, imaginar y armar algo entre muchos.',
       'Tanto los niños como los adultos aprenden al formar parte de un grupo de pertenencia. Por eso, consideramos fundamental construir un vínculo de confianza indestructible entre las familias y la escuela para que cada niño y niña se sienta seguro y contenido. Entre todos —infancias, familias, equipo docente y no docente— conformamos esta comunidad viva que se renueva cada año con la llegada de cada uno de sus nuevos integrantes.',

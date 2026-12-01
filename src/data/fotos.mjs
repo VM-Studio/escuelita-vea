@@ -360,7 +360,7 @@ export const fotos = [
     id: 'sala2-tunel-arena', nivel: 'jardin', carpeta: 'TALLER DE 2', archivo: 'jardin/TALLER DE 2/10-T2.jpg',
     ve: 'Dos chicos de 2 años asoman sonriendo desde un túnel rojo en la arena.',
     alt: 'Dos chicos del Taller de 2 asoman sonriendo desde un túnel en la arena.',
-    usos: ['Inicio · carrusel circular (“El juego y el arte son su lenguaje natural.”)'],
+    usos: [], // rev. 01-12-2026: la escuela pidió sacarla del carrusel del Inicio (tobogán)
     porque: 'Foto de la carpeta TALLER DE 2; juego y descubrimiento.',
     foco: '50% 50%',
   },
@@ -758,7 +758,7 @@ export const fotos = [
   },
   {
     id: 'jardin-tiza-piso', nivel: 'jardin', carpeta: 'PLÁSTICA', archivo: 'jardin/PLÁSTICA/9-PLAST.png',
-    ve: 'Una nena dibuja figuras grandes con tiza rosa en el piso.', alt: 'Una nena dibuja figuras grandes con tiza rosa en el piso.', usos: ['Colección del taller'], porque: 'Ampliación del material visual pedido por la escuela (más fotos del taller y de las producciones de los chicos).', foco: '50% 50%',
+    ve: 'Una nena dibuja figuras grandes con tiza rosa en el piso.', alt: 'Una nena dibuja figuras grandes con tiza rosa en el piso.', usos: ['Colección del taller', 'Inicio · carrusel circular (“El juego y el arte son su lenguaje natural.”)'], porque: 'Ampliación del material visual pedido por la escuela (más fotos del taller y de las producciones de los chicos).', foco: '50% 50%',
   },
   {
     id: 'jardin-arcilla-figuras', nivel: 'jardin', carpeta: 'PLÁSTICA', archivo: 'jardin/PLÁSTICA/5-PLAST.jpeg',

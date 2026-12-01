@@ -1,7 +1,7 @@
 # Manifest de fotos — La Escuelita
 
 > Generado automáticamente por `npm run fotos` a partir de `src/data/fotos.mjs`. **No editar a mano.**
-> Fecha: 2026-12-01 · Fotos en uso: 153
+> Fecha: 2026-12-01 · Fotos en uso: 152
 
 Cómo revisarlo: cada fila es una foto original del Drive (ruta relativa a `_material/fotos/`).
 La columna **Dónde se usa** indica la página y el bloque. Para cambiar una foto, avisá qué fila y por cuál
@@ -57,7 +57,6 @@ alternativos ni en archivos; los originales nunca se publican (se generan versio
 | `jardin/TALLER DE 3/1-T3.jpeg` | Jardín | TALLER DE 3 | Vista cenital: dos manos llenas de tierra sobre una mesa roja; exploración del material. | Jardín · ¿Qué nos diferencia? — La exploración | Investigación con los materiales cotidianos del taller. | — |
 | `jardin/TALLER DE 5/3-T5.png` | Jardín | TALLER DE 5 | Una nena pinta concentrada con témperas una composición de colores, con los crayones al lado. | Jardín · ¿Qué nos diferencia? — La autonomía | Concentración y decisión propia frente al trabajo. | — |
 | `jardin/PATIO/15-PATIO.jpeg` | Jardín | PATIO | Ronda de chicos sentados en la arena con baldes y palas, juegos de patio alrededor. | Jardín · interludio (“Se es con otro.”) | La construcción de lo social, en ronda. | — |
-| `jardin/TALLER DE 2/10-T2.jpg` | Jardín | TALLER DE 2 | Dos chicos de 2 años asoman sonriendo desde un túnel rojo en la arena. | Inicio · carrusel circular (“El juego y el arte son su lenguaje natural.”) | Foto de la carpeta TALLER DE 2; juego y descubrimiento. | — |
 | `jardin/TALLER DE 3/5-T3.jpeg` | Jardín | TALLER DE 3 | Una nena dibuja una espiral con el dedo en la tierra esparcida sobre la mesa. | Jardín · Nuestras salas — Taller de 3<br>Inicio · carrusel circular (“El juego y el arte son su lenguaje natural.”) | Foto de la carpeta TALLER DE 3; huellas que se convierten en algo con sentido. | — |
 | `jardin/TALLER DE 4/4-T4.jpeg` | Jardín | TALLER DE 4 | Un nene sonríe parado junto a su dibujo grande en tinta, colgado en la pared azul. | Inicio · rastro de fotos en el hero (solo desktop, al mover el mouse) | Foto de la carpeta TALLER DE 4; el dibujo organiza el esquema corporal. | — |
 | `jardin/TALLER DE 5/6-T5.jpeg` | Jardín | TALLER DE 5 | Chicos de 5 pintan juntos un paisaje grande con pinceles y frascos de tinta. | Jardín · Nuestras salas — Taller de 5 | Foto de la carpeta TALLER DE 5; el trabajo compartido se afianza. | — |
@@ -126,7 +125,7 @@ alternativos ni en archivos; los originales nunca se publican (se generan versio
 | `jardin/TALLER DE 5/11-T5.jpeg` | Jardín | TALLER DE 5 | Chicos pintan una construcción amarilla y roja de cartón en el taller. | Colección del taller | Ampliación del material visual pedido por la escuela (más fotos del taller y de las producciones de los chicos). | — |
 | `jardin/PLÁSTICA/7-PLAST.jpeg` | Jardín | PLÁSTICA | Vista desde arriba de chicos pintando dibujos de figuras con témpera y pinceles. | Colección del taller | Ampliación del material visual pedido por la escuela (más fotos del taller y de las producciones de los chicos). | — |
 | `jardin/PLÁSTICA/8-PLAST.jpeg` | Jardín | PLÁSTICA | Un chico dibuja hojas secas con crayones de colores, con hojas reales sobre la mesa. | Colección del taller | Ampliación del material visual pedido por la escuela (más fotos del taller y de las producciones de los chicos). | — |
-| `jardin/PLÁSTICA/9-PLAST.png` | Jardín | PLÁSTICA | Una nena dibuja figuras grandes con tiza rosa en el piso. | Colección del taller | Ampliación del material visual pedido por la escuela (más fotos del taller y de las producciones de los chicos). | — |
+| `jardin/PLÁSTICA/9-PLAST.png` | Jardín | PLÁSTICA | Una nena dibuja figuras grandes con tiza rosa en el piso. | Colección del taller<br>Inicio · carrusel circular (“El juego y el arte son su lenguaje natural.”) | Ampliación del material visual pedido por la escuela (más fotos del taller y de las producciones de los chicos). | — |
 | `jardin/PLÁSTICA/5-PLAST.jpeg` | Jardín | PLÁSTICA | Un nene mira las figuras de arcilla que modeló, alineadas sobre una tabla. | Colección del taller | Ampliación del material visual pedido por la escuela (más fotos del taller y de las producciones de los chicos). | — |
 | `jardin/PLÁSTICA/19-PLAST.jpeg` | Jardín | PLÁSTICA | Manos armando un corazón con papelitos blancos sobre papel negro. | Colección del taller | Ampliación del material visual pedido por la escuela (más fotos del taller y de las producciones de los chicos). | — |
 | `jardin/PLÁSTICA/4-PLAST.png` | Jardín | PLÁSTICA | Chicos pintan juntos con témpera azul y amarilla sobre una mesa larga. | Colección del taller | Ampliación del material visual pedido por la escuela (más fotos del taller y de las producciones de los chicos). | — |
