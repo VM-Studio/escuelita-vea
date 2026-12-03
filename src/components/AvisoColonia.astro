@@ -16,8 +16,10 @@ const whatsapp = `${NIVELES.jardin.whatsapp}?text=${encodeURIComponent(A.mensaje
   <div class="aviso" data-aviso data-aviso-hasta={A.hasta} hidden>
     <div class="aviso__velo" data-aviso-cerrar aria-hidden="true"></div>
     <div class="aviso__hoja" role="dialog" aria-modal="true" aria-labelledby="aviso-titulo" aria-describedby="aviso-texto" data-aviso-hoja>
-      <Mancha forma="a" color="arena" class="aviso__mancha aviso__mancha--arriba" />
-      <Mancha forma="c" color="verde" class="aviso__mancha aviso__mancha--abajo" opacidad={0.6} />
+      <div class="aviso__fondo" aria-hidden="true">
+        <Mancha forma="a" color="arena" class="aviso__mancha aviso__mancha--arriba" />
+        <Mancha forma="c" color="verde" class="aviso__mancha aviso__mancha--abajo" opacidad={0.6} />
+      </div>
       <button type="button" class="aviso__cerrar" data-aviso-cerrar>
         <span class="sr-only">Cerrar</span>
         <span class="aviso__x" aria-hidden="true"></span>
@@ -49,7 +51,7 @@ const whatsapp = `${NIVELES.jardin.whatsapp}?text=${encodeURIComponent(A.mensaje
   .aviso[hidden] { display: none; }
   .aviso__velo {
     position: absolute; top: 0; left: 0; right: 0; bottom: 0;
-    background: rgba(35, 32, 28, 0.55);
+    background: rgba(35, 32, 28, 0.38);
     opacity: 0;
     transition: opacity 0.45s var(--ease-suave);
   }
@@ -62,6 +64,8 @@ const whatsapp = `${NIVELES.jardin.whatsapp}?text=${encodeURIComponent(A.mensaje
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
     overscroll-behavior: contain;
+    scrollbar-width: none; /* tarjeta fija: sin barra (solo se desplaza en pantallas muy bajas) */
+    -ms-overflow-style: none;
     background-color: var(--papel);
     background-image: url('/textura-papel.png');
     border-radius: 1.25rem;
@@ -71,6 +75,9 @@ const whatsapp = `${NIVELES.jardin.whatsapp}?text=${encodeURIComponent(A.mensaje
     transform: translate3d(0, 1.25rem, 0) scale(0.97);
     transition: opacity 0.5s var(--ease-out), transform 0.6s var(--ease-out);
   }
+  .aviso__hoja::-webkit-scrollbar { display: none; }
+  /* Las manchas quedan recortadas dentro de la tarjeta: no agrandan el área desplazable */
+  .aviso__fondo { position: absolute; top: 0; left: 0; right: 0; bottom: 0; overflow: hidden; border-radius: inherit; pointer-events: none; }
   .aviso.is-abierto .aviso__velo { opacity: 1; }
   .aviso.is-abierto .aviso__hoja { opacity: 1; transform: none; }
   :global(html.reducido) .aviso__hoja, :global(html.liviano) .aviso__hoja { transform: none; }
